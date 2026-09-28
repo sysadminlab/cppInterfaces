@@ -83,6 +83,14 @@ Libs: -L\${libdir} -l$LIB_NAME
 Cflags: -I\${includedir}
 EOF
 #==========================
+cat > README << EOF
+$ autoreconf -i
+$ ./configure
+$ make
+$ sudo make install
+$ make clean
+EOF
+#==========================
 cat > doc/Makefile.am << EOF
 # Man страница (опционально)
 # man_MANS = ${LIB_NAME}.3
